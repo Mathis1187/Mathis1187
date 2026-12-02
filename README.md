@@ -29,12 +29,10 @@
 ## 03 // GITHUB ANALYTICS
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mathis1187&show_icons=true&bg_color=080810&title_color=00f0ff&text_color=e9d5ff&icon_color=d946ef&border_color=d946ef" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathis1187&layout=compact&bg_color=080810&title_color=00f0ff&text_color=e9d5ff&icon_color=d946ef&border_color=d946ef" alt="Languages" />
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mathis1187&bg_color=0d0918&color=c084fc&line=a855f7&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
-
+<img width="100%" src="assets/analytics.svg" alt="Public repository analytics — updated daily" />
 </div>
+
+[View GitHub activity](https://github.com/Mathis1187?tab=overview)
 
 <img src="assets/divider.svg" width="100%" />
 
@@ -45,6 +43,8 @@
 <img src="assets/divider.svg" width="100%" />
 
 ## 05 // PROJECTS
+
+<img src="assets/projects.svg" width="100%" alt="Project interface" />
 
 [![Explore projects](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-7E22CE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mathis1187?tab=repositories)
 
